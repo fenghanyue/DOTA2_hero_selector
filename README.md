@@ -1,15 +1,17 @@
 # DOTA2 选人推荐器
 
-目标是提供 Android APK 和静态网页：输入当前双方选人、ban 人和自己的位置，推荐最多 5 个英雄。
+下载并解压仓库，用浏览器打开 [web/index.html](web/index.html) 即可离线选人。选择自己打几号位，再点「＋ 队友」或「＋ 对手」，用中文、别名或英文缩写搜索。双方每个英雄的位置都能独立指定或留空，可另加禁用名单。每次修改都会重新推荐最多 5 个英雄，点开结果可查样本场次和胜负。
 
-目前处于 OpenDota 数据采集与初版方案验证阶段，推荐模型、APK 和网页尚未实现。
+推荐和评估共用 7.42 与 7.42a 的合并样本，按开赛时间排除 7.41。页面显示统计快照的时间和场次，估算胜率仅用于排序；这次回测中，加入阵容信息的预测收益很小且方向不一致。[评分方法与复现步骤](docs/draft.md) · [留出集评估](docs/draft-evaluation.json)
+
+## 数据采集与历史记录
 
 - [OpenDota 数据进展与初版方案](docs/opendota-progress.md)
 - [采集脚本使用说明](docs/opendota-collection.md)
 - [真实样例与字段说明](samples/opendota/README.md)
 - [个人 OneDrive：云端备份与恢复](docs/onedrive-backup.md)
 
-Python 3.10 及以上，无第三方包依赖。在仓库根目录运行：
+采集脚本要求 Python 3.10 及以上，无第三方包依赖。完整测试另需 Node.js 18+。在仓库根目录运行：
 
 ```bash
 python scripts/collect_opendota.py --source ranked --output data/opendota/ranked-demo --detail-limit 100 --max-list-pages 1 --request-limit 180 --daily-budget 180 --rpm 50

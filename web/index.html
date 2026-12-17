@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>天梯选人 · DOTA 2</title>
+  <link href="style.css" rel="stylesheet">
+  <script defer src="heroes.js"></script>
+  <script defer src="model.js"></script>
+  <script defer src="recommend.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <svg width="42" height="42" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+          <path d="M22 2 42 22 22 42 2 22Z" stroke="currentColor" stroke-width="2"/>
+          <path d="M12 27 19 11 21 21 32 16 25 33 23 23Z" fill="currentColor"/>
+        </svg>
+        <div><small>DOTA 2 &nbsp; / &nbsp; RANKED</small><h1>天梯选人</h1></div>
+      </div>
+      <div class="actions"><button id="reset">清空</button></div>
+    </header>
+    <div id="source"></div>
+    <div class="layout">
+      <section class="input panel">
+        <h2>我的位置</h2>
+        <div id="positions" aria-label="我的位置" role="group"></div>
+        <div id="allies" class="group"></div>
+        <div id="enemies" class="group"></div>
+        <div id="bans" class="group"></div>
+        <p class="hint">双方位置都可以留空。想换英雄，点名字即可。</p>
+      </section>
+      <section class="output panel" aria-labelledby="title">
+        <div class="row"><h2 id="title">推荐英雄</h2><small id="status" aria-live="polite"></small></div>
+        <div id="results"></div>
+        <details class="method">
+          <summary>这些数值怎么算？</summary>
+          <p>按 7.42 及 7.42a 同位置的历史战绩排序。场次越少，胜率越向该英雄整体水平和 50% 靠拢。再参考与你方的搭配、对敌方的战绩，按样本量调整。位置未知时，只合并该队尚未被指定的位置记录。</p>
+          <p>显示的是未校准的胜率估计，供选人排序用。场次为该位置全部样本；点英雄可查看每组搭配、对位的数据。不同组合可能来自同一场，不能相加。</p>
+          <p id="coverage"></p>
+        </details>
+      </section>
+    </div>
+    <footer>数据来源：OpenDota 天梯全英雄选择 · Valve 官方职责 · 本地计算</footer>
+  </main>
+  <dialog id="picker" aria-labelledby="pickerTitle">
+    <div class="row"><h2 id="pickerTitle"></h2><button id="close" aria-label="关闭">✕</button></div>
+    <input id="query" aria-label="搜索英雄" type="search" placeholder="输入英雄名、别名或英文缩写，如小强、CK" autocomplete="off" autofocus>
+    <div id="catalog"></div>
+  </dialog>
+</body>
+</html>

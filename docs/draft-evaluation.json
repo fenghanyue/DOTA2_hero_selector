@@ -1,0 +1,365 @@
+{
+  "source": "supplied ranked rows",
+  "unique": 40025,
+  "eligible": 31074,
+  "excluded_before_7_42": 8951,
+  "input_sha256": [
+    "0079ab073296d2f35db7482684eb6b460a9331cb91d67a97a6e9cc1e3f59a91d",
+    "03c4ef80157f6a008a1b3d7373fe3f855ec20de840d9f2435651cf7e84006988",
+    "03d69bccd356d2b45c9b46c63e97d7c357b2b28ce336469dfa956d1477f8d236",
+    "051f63dba7709e443a59ca8bacec86a78c66a2f07b9801df6816ecf95c151dbf",
+    "08286100e0de7821898217a96d238b3a3f1327a32493115780b3548c65ae25dc",
+    "09c2cbce477f5c44588b945d8d018a593b56a5472c576e3ba8c6cbbe790295f8",
+    "09f8b917a1b236509248ffc7c88f12c3ce19f1ec90c0cd0955ce8a0a60746b78",
+    "0ad5f60236479b6c20e70c442d4e66ae8ae7a1ccc2c7f904396344018b58c0e1",
+    "0f27f368d19337edbdd8509a5d91a0608822e319d7ccd894dff8aef33195ab2e",
+    "11d93fa1289129ae1ecf55edc8a83fe3d0adf169af33bd1f733b7f7d9d153179",
+    "12b92ec7b8cc2b58d66aab88c794f5ed0e7b85b433528f8519e125dfcb905d2d",
+    "130934a0574a66a90a307a1434f61c555d560a30f12b7c7d56e1118db53311bc",
+    "137850f617e48cbb5378cdf9b0e167298c45569d993f0306a68dbaf7d11a1cf4",
+    "16fe90f9f3798355c392cf6527fc9560b0cfa763c1dcccb236ed95e3ed550d17",
+    "170f293325dae07189079c657b7f84682519f74fea052feb9d9df205f5e146c0",
+    "1ca02202c51a63ca4371e8f667c0df00b09eb3ff04310892ec252cddd6366b72",
+    "20c59013b4ffc87c5462fbda7f4f411187ce80744ae1107331c9054d148e51fa",
+    "26d75ce938a5106bb62c282fb213eb06ba52a5d9b64ddd8f080131f553c04f3d",
+    "2718e1b907cddf7a20bc400e002e0c82acaf9956ae12acc81d4852c783b78bcf",
+    "2a602921eda331348f5f54642e42143aad2925b713e59fe9f8ed929834cb2ef9",
+    "2a982dd07936f197da5770d680d1b2b6661ca858874f4650354d3425a9312f2c",
+    "2deded748e791b2f1c30b20b687abb1a9bd5d6d8bfe997c3b642e8f9a2f19652",
+    "2f0304fdd3250155532e4b1d6449fcef6009954f4df48b377d6d53f84f34fb58",
+    "3717241c4758b0b433fca6c926829803fa04ab8e8d7bc93c639f3c99fd9f768b",
+    "374b8da6db6780fdf43ff2ecec8a39d9400adfd8f598e9b629cc09996a94ae16",
+    "37f934dc564f37db382bef08892c7b4bfc64c330c5049352d45f8a49c74e7916",
+    "389bde2284ad70cccea999dd2fb451c0b73bf4baa29c7f75ffd65c1ca59abf63",
+    "398ba9114fd69e63ec1bdd25a66130a12eae5b1de1fa99c8c32e2e9b39f1c7e0",
+    "479f8369b01e3b7a8919e306ab5fdf60807364fe095b3d6253aeee5e0e5d4dbe",
+    "490b948b403f7f634004e5d78e0bf0059fd9971b7bdff133bf61a7b422b265be",
+    "4aaa6ac723cdfb5b99e0fb2abe1fe7fe67e4f0a694f182bbcf2b072ec6b15cd5",
+    "4b7b2d97899f6957523a43e6ee5d5d998edee54968f2c3e67369b3fa8a0f06b3",
+    "4e538f83a51968ad2da1bdcc26b426c6aed529cbf2f854c6e6b1d27c2d811a93",
+    "4ec84caf7a7bc6664552c8eea710616f58833ae93b51cdbf41490502ff5f661d",
+    "4f03144c8c682d04ff6f0d6c9e03e398c303eb5b251058ed8ae31bd9b66d1242",
+    "500fee618580119d87d4cae05f6239adb5268e906116145912933bff02f57ece",
+    "50ae8fdb255c1b414c01e3c21bed1826e7020d2ae8f5039490d3db0715e83be3",
+    "528b4b3d6030036e25d1e0ffefc5aba6c1be4bfe130ec75c2e5617af68773e7c",
+    "531855986a8640518640ffb65b9ec1c3acef01e4fccc55e7a9106349e3ad81dd",
+    "537f73f5848837f018234f4e6e7f7d714aba908ed17d942654e5d88f0b1c3b73",
+    "5a48b7d3c681673250c652ea608dc8413779a6fd4614277b6e2af928b72d7a55",
+    "5cebffdb8f56cbcf2bc16d01dcb5ac3b023f176e268437a7fff9eb51684b279e",
+    "5d37c2658e4df41269e52ef14dce84008b30ae4e3ad739b45efe55f3fcf9e735",
+    "5f26a22011af0330d3b617681c17fba0b2564b7ed70c1d4777999f3b7ab54f78",
+    "6032b75d32b532c7d666e8227fce98ada27083147fa0f243011c653a7f367d5c",
+    "60d290a0f269b4ac04ace4c48fbc05481735b5675b70137c1cbc62d7a89a5c3e",
+    "644d0d613c910fc9e4bb50173ab17fcfc689102d069bf14f5e42e823aa48b865",
+    "64cd965e23d66855da59e59f8c4d011beb11a3b543cec35ff6ea7555294a7714",
+    "69776a6c32621f2d66ed72a70b80051f1acbfecf9795363033ede5ca605c615a",
+    "69a739c05472b8f0983debf53c63939a59d31b3e62c8753b03b5b5297ddac3b3",
+    "69f75b5703217a1641b8c38ee10f71a15035ba090df1966e2637d113e88c57c1",
+    "6c8b115eed81cf81cff5a531023e4eadf6e75aeb73e127ae2046e4d3ded725e3",
+    "6f03d6145ced44290ef2fa12655749e90996ce8a9b105242b4d9102628be0da5",
+    "70682d8dd81dbeb7e051e9b89991c68d36a27ed9714aeca06365383462a7d0cc",
+    "721946734f34cc57431c20a932014c5c606672a1609c33710dd21431e17c2aed",
+    "72a6da1bae77ad2e571d6d082b0486e30ee21ff043b574e31d2a2dff29b9c693",
+    "75be3509fe1d5d5573e3e8195e4bee9f0d1b30d1cf651b58611c2bdf9cf77b2f",
+    "77a55440df76fb000da5a4498b7ccbf4b64a7d781145759375e34bceaff74f6b",
+    "80a19aeabf9a61587548c2fba4423a6b20dd04222ddb6d135e840fdf8a3d8fb6",
+    "820d213adafeba095bdf28ba91cd6dde3e460ba9f6ca31fa6f85af8e0e99bc7c",
+    "8557c83cf2eaecb4e968f81b81d0de2d538da96ecbd56376f269908427d75432",
+    "8889b3bb26fd744518bb52616ebd13cc04e5ed7f9802198c9a60a2b4349145ae",
+    "8e3949114ad01d123fe8501fe84ae7fe1b7e3bef7579b0c18038dbce4ecc86e5",
+    "906b58f82498cbb33b5ddebcb25e6b294dd113301a3da4d664900785c75b0be2",
+    "985c647afa4dded94d43245e1db73bf3dfb1f2550e25177bc41eb65319d4ea8c",
+    "9a86dd90e30a8832de52e21b0cada37099d68bce0e9c398b5f4011a1816083e3",
+    "9a8b9f0c062c83a5fd0da9e9626a4f155a035360472e028b16a7f15e8de9d602",
+    "a0827dd727071a5216541ade8750d178dad97215a4170fc46080c60226458aa0",
+    "a0a3d573ab5b80ae07f544647f39e6260d147dabd7cb9e207868e660b42aaa32",
+    "a0ab7239a0959841ecb3d08d863da903460c0a91b602d7b1a9cb848197b98dd3",
+    "a3adcc34a9e451db6d58d4740e6ecab405443f2034e368a76cf2ed62731fc04a",
+    "a58d975be3306504e3dada86c301b3091ecfb18a24c9f13ba855b19bab2ab3d7",
+    "a7cbf42d0a58525a5a666f23d6e7011df3e16ddf7000faa38c10ebcb6ed90293",
+    "a97a92440350a5c46556612423cef42051220cbe5b44045958d4eff5407d7104",
+    "aa1996a4cee65e358416fd338645e795131aff44959a58b565543a34ffa3b026",
+    "ab776e308084c6bc855aa0e88c682c49aff6cfe3b68c7b5166ba454ef0e84e45",
+    "ac2748f9e1e70e1cfe6e301f2d13564a85d8756767fc8082f3c5d422a33d61a1",
+    "ac5ad623fd9730c1abcf1350407d479a2a47c00eb5299f25fb4e0e8ce640b0c9",
+    "ae35aaaf537527cf48b00b96b72924baf1406316245c685f7e9800b91f14b04d",
+    "b73f8ec8cf9be54b747e01898f2ef390f9ae62790dc102a3a35f0f5396621dbf",
+    "b788bb676b07e57a1f7c114ff63f13592c1f6c22036f5a1eb4d53d58a5432366",
+    "baa64b988edabf542cc47f1f6f388d74ba4052eac8fdcc3d6daceb7e9402e44d",
+    "bc476eaaa0048ff4c1784380f1d6bbe97e1c02905eec5116ff5eee60aa14626c",
+    "c0021b6b895afeb78e28b8f24ec8ec3bfd65354d63358dd6e7368025867f295d",
+    "c179f2f91e5c2b881e899ccc5eb95999dbfed0f2f22486cd6aacac12d26a0c4b",
+    "c2dec4487813d255c0d7c2aacbfa5c5eb69d8c3ac3d0a3e366663e2490f8593b",
+    "c4b6b0f6798f669914519c733ac686f5f194850a9f6c8e53a5a4bf4242baea8e",
+    "c5fc0e44a8fba945ba8e3c58fa57acb327167f1e4736b989f86ae91e0b49e4a8",
+    "cb930c8107c7da241b11192ea2730fbb8e38483ad82d99f77913665d17f634f2",
+    "cc5dd832dd7b3692fc3caf70ec3382e732f3b72214744a6221660b105e0011ee",
+    "cdc2e7573f50697ff22ef8e6ad2e3ac23c9a1eb95d29198ff001381b843686d0",
+    "d0cff3ca79fc1154febfaeb1560136086b4d597ac8bd5f66958266143ff6ef0e",
+    "d2905130916734fa6bce17889cf2382a6193734d44f0bd4ba622801ddcc62191",
+    "d41fa8f82f6079b5634858af8707037c8bb9a74dae7aef74be27879aff363f7e",
+    "d4892a23a5e098abbe50cdc874dc5d56972adc1c9f8e53a81d824be4a29ee159",
+    "d552129a4eff2fca0ed7a30db51d4c024055bb919a13f608f38d2cbe7b49abda",
+    "d6e596d7d005c0ebf474a3478728498ede44b85931bb0f4749ea104b05cb56c2",
+    "d72fe1310893555438ac9b7dde24838193ef967ffbc5253ff5bee05bd5d4739b",
+    "d763db83d6b11848c0a595415d7ecbeb74c7b0eebeab1318bb8dd0ed6bf2f3ae",
+    "d76ac925dd39aa78ce304ae43b43c4103c1cb9883bb14fb74f98c56575c75c14",
+    "da2b540a41c37129f60500b4bebb74c2bf16a5e9566c0b06f0ad9851cdcb748f",
+    "dac95da3eafbb5525f2e8cd74d8d9a488352727c6cd56765e649fc41f0fbd830",
+    "dcca132456c87961368c4375ad700e10bd9750d0b09e528ff9f09a53414a5c91",
+    "dceee1bbffda30c02b688285d9ec85e4ec43681cd1c844f59df6325f9abee805",
+    "dd294b1d78ba1789e8c1eeb08d1abad60a450b7d47271e6bf0668d4fa2149892",
+    "e20109e01afe975b4f8c51f4e58f372be356c5fe8b1f69359eb6f5c65f60a887",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "e495d9df65c8b1f0bce78d1701658344c452150e6d54e19120c54111a9bcc023",
+    "e6db962b226de784c738033db788df7662f2dcf9af0ab53cc16a34bc601f3bda",
+    "e7ba2afa59603558040617dbe5fc0f4a0255023a346e1252f9ad662daa97c80c",
+    "eaf0a5c2ea3ab973b60db95337edd2066f0580ad95128ebb06d1cdc1bacc7ab1",
+    "f1177162150e22aa62df3ef72fb8b308324635ececf16d89e849a520765ce27f",
+    "f22fe536db30cb39947f9857f322f316bb5ffed035d5a1663cbce2b7cc40528f",
+    "f3507e3cc3b7956120a7b0ab26c6503ec68a8320f4bcebee7c988222734b9a2b",
+    "f6d9cdea9816f831577637f9913318d40b3bcb66e84bcb59d8070e58b8e1ad47",
+    "f6f5a488da4c69efdfd3469fe01e8680c73bb47922837c055a72ccbe37402ccb",
+    "f8ecd49ed3511c66644c3cc98d57d456819218d57517bcb3e101e3ef8196945d",
+    "faef84f2b1e5e01d6398a13e11803cde0c4a2e5393383dac9876873258c7eac1",
+    "fd633043f34241cba7d0343c1094ac892e5d5a5c375aea7f323e91e7519e382b"
+  ],
+  "code_sha256": {
+    "scripts/build_draft.py": "8876a2875bdfd5eee21ac8f6d270ba33c590bd952149786900f36dbd1f7e6b1d",
+    "scripts/evaluate_draft.py": "96d5e8920cdcc9aa70353dd5c941b2b5819a5014acee40a164777dccf6cc8b02",
+    "scripts/evaluate_draft.js": "8240b3c521264243db8cb4a8beedbb124d5c7dea0f94dba9e65a98eaa4b1d2b2",
+    "web/recommend.js": "db6e4e8c9578b9be7c15d2a4f68ea0ebbe989964a00864338f088cdce5b62d11",
+    "web/heroes.js": "2727ed65f7f864443a486064157f212d5431e779348c7d777e18462e476d5a20"
+  },
+  "start_7_42_inclusive": "2026-11-18T21:28:07.019Z",
+  "method": [
+    "All 7.42+ matches pooled by kickoff time, independent of the OpenDota patch label.",
+    "Earliest 80% of the pooled cohort trains; all cutoff ties move to test.",
+    "Both teams, all five roles per match. Views are correlated, not independent matches.",
+    "Two allies and two opponents sampled without the candidate; same heroes in each case.",
+    "role_only ignores context; unknown hides all four roles; mixed shows one per side; known shows all four.",
+    "Brier and natural-log loss use only actual picks passing the same role eligibility gate; lower is better.",
+    "five_available counts drafts with five legal suggestions. top5_matches_choice is agreement with the recorded pick, not win-rate lift.",
+    "Final lineups masked to simulate a partial draft. No actual pick order or counterfactual wins observed."
+  ],
+  "versions": {
+    "7.42+": {
+      "status": "evaluated",
+      "matches": 31074,
+      "train": {
+        "matches": 24858,
+        "first": "2026-11-19T01:24:36+00:00",
+        "last": "2026-12-11T02:05:03+00:00"
+      },
+      "test": {
+        "matches": 6216,
+        "first": "2026-12-11T02:05:08+00:00",
+        "last": "2026-12-17T02:02:45+00:00"
+      },
+      "overall": {
+        "views": 62160,
+        "five_available": 62160,
+        "eligible_picks": 59520,
+        "metrics": {
+          "fair_coin": {
+            "brier": 0.25,
+            "log_loss": 0.69314718
+          },
+          "role_only": {
+            "brier": 0.24898234,
+            "log_loss": 0.69112387
+          },
+          "unknown": {
+            "brier": 0.24889307,
+            "log_loss": 0.69095142
+          },
+          "mixed": {
+            "brier": 0.24895986,
+            "log_loss": 0.69108375
+          },
+          "known": {
+            "brier": 0.24904353,
+            "log_loss": 0.69125053
+          }
+        },
+        "top5_matches_choice": {
+          "role_only": 3661,
+          "unknown": 3770,
+          "mixed": 3746,
+          "known": 3747
+        }
+      },
+      "by_position": {
+        "1": {
+          "views": 12432,
+          "five_available": 12432,
+          "eligible_picks": 11926,
+          "metrics": {
+            "fair_coin": {
+              "brier": 0.25,
+              "log_loss": 0.69314718
+            },
+            "role_only": {
+              "brier": 0.24966168,
+              "log_loss": 0.69250142
+            },
+            "unknown": {
+              "brier": 0.24953271,
+              "log_loss": 0.69225266
+            },
+            "mixed": {
+              "brier": 0.24958792,
+              "log_loss": 0.69236476
+            },
+            "known": {
+              "brier": 0.24967169,
+              "log_loss": 0.69252965
+            }
+          },
+          "top5_matches_choice": {
+            "role_only": 520,
+            "unknown": 479,
+            "mixed": 498,
+            "known": 495
+          }
+        },
+        "2": {
+          "views": 12432,
+          "five_available": 12432,
+          "eligible_picks": 11889,
+          "metrics": {
+            "fair_coin": {
+              "brier": 0.25,
+              "log_loss": 0.69314718
+            },
+            "role_only": {
+              "brier": 0.24762304,
+              "log_loss": 0.68836686
+            },
+            "unknown": {
+              "brier": 0.24769523,
+              "log_loss": 0.68851806
+            },
+            "mixed": {
+              "brier": 0.24770559,
+              "log_loss": 0.68853118
+            },
+            "known": {
+              "brier": 0.24775614,
+              "log_loss": 0.68863262
+            }
+          },
+          "top5_matches_choice": {
+            "role_only": 493,
+            "unknown": 585,
+            "mixed": 581,
+            "known": 574
+          }
+        },
+        "3": {
+          "views": 12432,
+          "five_available": 12432,
+          "eligible_picks": 11764,
+          "metrics": {
+            "fair_coin": {
+              "brier": 0.25,
+              "log_loss": 0.69314718
+            },
+            "role_only": {
+              "brier": 0.24814968,
+              "log_loss": 0.68947235
+            },
+            "unknown": {
+              "brier": 0.24775105,
+              "log_loss": 0.68867451
+            },
+            "mixed": {
+              "brier": 0.24793098,
+              "log_loss": 0.68903934
+            },
+            "known": {
+              "brier": 0.24798343,
+              "log_loss": 0.68914305
+            }
+          },
+          "top5_matches_choice": {
+            "role_only": 1066,
+            "unknown": 875,
+            "mixed": 861,
+            "known": 868
+          }
+        },
+        "4": {
+          "views": 12432,
+          "five_available": 12432,
+          "eligible_picks": 11915,
+          "metrics": {
+            "fair_coin": {
+              "brier": 0.25,
+              "log_loss": 0.69314718
+            },
+            "role_only": {
+              "brier": 0.24954293,
+              "log_loss": 0.69223823
+            },
+            "unknown": {
+              "brier": 0.24961821,
+              "log_loss": 0.69239431
+            },
+            "mixed": {
+              "brier": 0.24967588,
+              "log_loss": 0.69251026
+            },
+            "known": {
+              "brier": 0.24980016,
+              "log_loss": 0.69275795
+            }
+          },
+          "top5_matches_choice": {
+            "role_only": 619,
+            "unknown": 789,
+            "mixed": 768,
+            "known": 772
+          }
+        },
+        "5": {
+          "views": 12432,
+          "five_available": 12432,
+          "eligible_picks": 12026,
+          "metrics": {
+            "fair_coin": {
+              "brier": 0.25,
+              "log_loss": 0.69314718
+            },
+            "role_only": {
+              "brier": 0.24991159,
+              "log_loss": 0.69299487
+            },
+            "unknown": {
+              "brier": 0.24984167,
+              "log_loss": 0.69286437
+            },
+            "mixed": {
+              "brier": 0.24987408,
+              "log_loss": 0.69292343
+            },
+            "known": {
+              "brier": 0.24998068,
+              "log_loss": 0.69313818
+            }
+          },
+          "top5_matches_choice": {
+            "role_only": 963,
+            "unknown": 1042,
+            "mixed": 1038,
+            "known": 1038
+          }
+        }
+      }
+    }
+  }
+}
